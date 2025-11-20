@@ -1,0 +1,15 @@
+
+
+/* La petite encoche */
+.bubble::after {
+  content: "";
+  position: absolute;
+  bottom: 0;          
+  right: 90px;         
+  width: 0;
+  height: 0;
+  border: 50px solid transparent;   
+  border-top-color: #00d820;     
+  border-bottom: 0;
+  margin-bottom: -10px;           
+}
