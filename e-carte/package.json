@@ -7,9 +7,13 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "firebase:login": "firebase login",
+    "firebase:init": "firebase init hosting",
+    "deploy": "vite build && firebase deploy --only hosting"
   },
   "dependencies": {
+    "firebase": "^12.6.0",
     "framer-motion": "^12.23.24",
     "qrcode.react": "^4.2.0",
     "react": "^19.2.0",
